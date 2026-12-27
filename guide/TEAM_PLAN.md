@@ -2,8 +2,8 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 2.0 |
-| **Date** | 25 December 2026 |
+| **Version** | 2.1 |
+| **Date** | 27 December 2026 |
 | **Status** | Draft |
 | **Authors** | Khadijah Zahoor, Aleeza Qaiser, Saad Mughal, Zainab Ali Baig |
 | **Supervisor** | Nouman Ali |
@@ -115,15 +115,15 @@ See [`../CONTRIBUTING.md`](../CONTRIBUTING.md) for the full Git cheat sheet, VS 
 
 ### Already Done
 
-- [x] Shared Git repository (`project-part-I`) created with `main` and local `develop` branches and repository guides (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `LICENSE`, `.github/pull_request_template.md`).
+- [x] Shared Git repository (`project-part-I`) created with `main` and `develop` branches pushed on GitHub, branch protection enabled on `main`, and repository guides (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `LICENSE`, `.github/pull_request_template.md`).
 - [x] Superseded legacy deliverables removed and the three v1.0 base documents added in `guide/` (`APP_OVERVIEW.md`, `DOCUMENTATION_INDEX.md`, `DOCUMENTATION_STANDARD.md`).
-- [x] Empty `docs/` folder created for Deliverable 4 and later documents, and BNU logos placed in `assets/bnu-logo/`.
+- [x] `docs/` folder created and populated with merged Deliverable 4 Markdown files (`SRS.md`, `USE_CASES_AND_USER_STORIES.md`, `DATA_AND_DATASETS.md`, `UI_UX_DESIGN.md`, `TRACEABILITY_MATRIX.md`, `DECISIONS_LOG.md`), and BNU logos placed in `assets/bnu-logo/`.
 - [x] Pre-locked Use Case table (`UC-001` to `UC-023`) and Screen table (`SC-001` to `SC-017`) defined in Section 6 of this plan so everyone can work in parallel.
 
 ### Quick Team Alignment (All Four: Friday 25 December, by 5:00 pm)
 
 - [ ] Each member reads `guide/APP_OVERVIEW.md`, `guide/DOCUMENTATION_STANDARD.md` and `guide/DOCUMENTATION_INDEX.md`.
-- [ ] Repository owner pushes `develop` to GitHub (`git push -u origin develop`) and enables branch protection on `main` (require pull request and at least 1 approval; block direct pushes, force pushes and deletion).
+- [x] Repository owner pushes `develop` to GitHub (`git push -u origin develop`) and enables branch protection on `main` (require pull request and at least 1 approval; block direct pushes, force pushes and deletion).
 - [ ] Team reviews the 14 choices in Section 21 of `guide/APP_OVERVIEW.md`. If any rule changes, update `guide/APP_OVERVIEW.md` first before anyone starts drafting.
 - [ ] Team confirms the pre-locked `UC-001` to `UC-023` and `SC-001` to `SC-017` tables in Section 6 (and approves logging `SC-001` to `SC-017` in `docs/DECISIONS_LOG.md`, since `guide/DOCUMENTATION_STANDARD.md` does not define screen codes).
 - [ ] Zainab and Saad create one shared Figma file with two separate pages: **User App (Android 360px)** and **Admin Dashboard (Desktop)**.
@@ -223,16 +223,16 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Checklist:**
 
-- [ ] **Functional requirements (`FR-AREA-###`):** Write requirements using **only** the 13 Must Have area codes from Section 6.2 of `guide/DOCUMENTATION_STANDARD.md`: `AUTH`, `ENTRY`, `OCR`, `CAT`, `COA`, `LEDGER`, `PRICE`, `BUD`, `BILL`, `AI`, `ADMIN`, `ANLY`, `PRIV`. Do **not** include Optional area codes `LOC` or `EXP`.
-- [ ] **Requirement format:** Use the 5-field layout from Section 6.3 of `guide/DOCUMENTATION_STANDARD.md`: Code and title, Statement (using `shall`), Priority (`Must Have`), Source (exact section of `guide/APP_OVERVIEW.md`), and Acceptance criteria (including error cases).
-- [ ] **Non-functional requirements (`NFR-QUALITY-###`):** Write requirements for `SEC`, `PERF`, `USAB`, `COMP` and `REL` using the exact targets in Section 16 of `guide/APP_OVERVIEW.md`. State clearly that these are targets, not measured results.
-- [ ] **Business requirements (`BR-###`):** Include concise business requirements grounded in Sections 1 to 3 of `guide/APP_OVERVIEW.md` if required by the official SRS marking sheet.
-- [ ] **No duplicate or reused codes:** Check every code appears once.
-- [ ] **User stories (`US-001` onwards):** Write at least one story per Use Case (`UC-001` to `UC-023`) using the format `As a [User/Admin], I want to ..., so that ...`. Link each story to its pre-locked `UC-###` code and your `FR` codes. Mark required features **Must Have** (including Admin `CSV` and `PDF` export). Include testable acceptance criteria using exact overview numbers (for example: 80% and 100% budget alerts, 10 MB image limit, 10 users and 20 purchases k-anonymity minimum, 5 failed logins in 15 minutes).
-- [ ] **Software development process model (in `docs/SRS.md`):** Propose and justify a model. **Incremental** is a candidate (**Proposed**) because Section 20 of `guide/APP_OVERVIEW.md` already defines a six-step build order. Justify your choice against requirement stability, two semesters, four students, scope risk (Version 1 is large), supervisor feedback and technical complexity. Map the six build steps from Section 20 to increments. Note that the approved choice will be logged in `docs/DECISIONS_LOG.md` and expanded in `docs/SDS_ARCHITECTURE.md` later.
-- [ ] Add a standard metadata table (Version, Date, Status: `Draft`, Authors) at the top of `docs/SRS.md`.
+- [x] **Functional requirements (`FR-AREA-###`):** Write requirements using **only** the 13 Must Have area codes from Section 6.2 of `guide/DOCUMENTATION_STANDARD.md`: `AUTH`, `ENTRY`, `OCR`, `CAT`, `COA`, `LEDGER`, `PRICE`, `BUD`, `BILL`, `AI`, `ADMIN`, `ANLY`, `PRIV`. Do **not** include Optional area codes `LOC` or `EXP`. *(72 FRs verified in `docs/SRS.md`.)*
+- [x] **Requirement format:** Use the 5-field layout from Section 6.3 of `guide/DOCUMENTATION_STANDARD.md`: Code and title, Statement (using `shall`), Priority (`Must Have`), Source (exact section of `guide/APP_OVERVIEW.md`), and Acceptance criteria (including error cases).
+- [x] **Non-functional requirements (`NFR-QUALITY-###`):** Write requirements for `SEC`, `PERF`, `USAB`, `COMP` and `REL` using the exact targets in Section 16 of `guide/APP_OVERVIEW.md`. State clearly that these are targets, not measured results. *(17 NFRs verified in `docs/SRS.md`.)*
+- [x] **Business requirements (`BR-###`):** Include concise business requirements grounded in Sections 1 to 3 of `guide/APP_OVERVIEW.md` if required by the official SRS marking sheet. *(6 BRs verified in `docs/SRS.md`.)*
+- [x] **No duplicate or reused codes:** Check every code appears once.
+- [x] **User stories (`US-001` onwards):** Write at least one story per Use Case (`UC-001` to `UC-023`) using the format `As a [User/Admin], I want to ..., so that ...`. Link each story to its pre-locked `UC-###` code and your `FR` codes. Mark required features **Must Have** (including Admin `CSV` and `PDF` export). Include testable acceptance criteria using exact overview numbers (for example: 80% and 100% budget alerts, 10 MB image limit, 10 users and 20 purchases k-anonymity minimum, 5 failed logins in 15 minutes). *(`US-001` to `US-024` merged into `docs/USE_CASES_AND_USER_STORIES.md`.)*
+- [x] **Software development process model (in `docs/SRS.md`):** Propose and justify a model. **Incremental** is a candidate (**Proposed**) because Section 20 of `guide/APP_OVERVIEW.md` already defines a six-step build order. Justify your choice against requirement stability, two semesters, four students, scope risk (Version 1 is large), supervisor feedback and technical complexity. Map the six build steps from Section 20 to increments. Note that the approved choice will be logged in `docs/DECISIONS_LOG.md` and expanded in `docs/SDS_ARCHITECTURE.md` later. *(Logged as `DEC-002` **Proposed**.)*
+- [x] Add a standard metadata table (Version, Date, Status: `Draft`, Authors) at the top of `docs/SRS.md`. *(Added during integration.)*
 
-**Done when:** Every Must Have feature has testable `FR`/`NFR` codes, all 23 pre-locked `UC`s have user stories, the software model justification is complete, and branch `docs/d4-srs-and-stories` is pushed.
+**Status:** Complete and merged via PR `#2` (with file placement and metadata table fixed during integration).
 
 ---
 
@@ -244,19 +244,19 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Checklist:**
 
-- [ ] Write all 23 use cases (`UC-001` to `UC-023`) using the exact IDs, names, actors and diagram groups in Section 6.1.
-- [ ] For **every** use case, include:
+- [x] Write all 23 use cases (`UC-001` to `UC-023`) using the exact IDs, names, actors and diagram groups in Section 6.1.
+- [x] For **every** use case, include:
   - ID and title
   - `APP_OVERVIEW.md` section reference
-  - `FR` link placeholder: `FR: [mapped at merge]`
-  - Primary actor and any secondary/external actors (mark external email service as **Proposed**)
+  - `FR` link placeholder: `FR: [mapped at merge]` *(mapped to `docs/SRS.md` codes during integration)*
+  - Primary actor and any secondary/external actors (mark external email service as **Proposed**) *(`UC-022` secondary actor aligned during integration)*
   - Trigger
   - Pre-conditions
   - Main success scenario (numbered steps)
   - Alternative and error flows
   - Post-conditions
-- [ ] Enforce required relationships: `UC-005` to `UC-008` and `UC-015` all `<<include>>` `UC-009`; `UC-020` `<<extend>>` `UC-019`.
-- [ ] Cover key error flows from `guide/APP_OVERVIEW.md`:
+- [x] Enforce required relationships: `UC-005` to `UC-008` and `UC-015` all `<<include>>` `UC-009`; `UC-020` `<<extend>>` `UC-019`.
+- [x] Cover key error flows from `guide/APP_OVERVIEW.md`:
   - Receipt scan fails or exceeds 60 seconds (retry or manual entry)
   - Invalid file type or image larger than 10 MB
   - Future purchase date rejected
@@ -266,14 +266,14 @@ Each package below is self-contained. Follow your own section without waiting on
   - Login throttled after 5 failed tries in 15 minutes (without revealing whether the email exists)
   - Budget warning at 80% and alert at 100% (saving still allowed)
   - Admin query or cell hidden for privacy (k-anonymity or suppression, never shown as `0`)
-- [ ] Draw **4 UML Use Case Diagrams in PlantUML** matching the diagram groups in Section 6.1:
+- [x] Draw **4 UML Use Case Diagrams in PlantUML** matching the diagram groups in Section 6.1:
   1. Account (`UC-001` to `UC-004`)
   2. Expense entry (`UC-005` to `UC-009`)
   3. Tracking and help (`UC-010` to `UC-016`)
   4. Admin (`UC-017` to `UC-023`)
-- [ ] On each PlantUML diagram: add a titled system boundary, place actors outside the boundary, label `<<include>>` and `<<extend>>` arrows clearly, confirm names match the text exactly, and write a short plain explanation beneath each diagram.
+- [x] On each PlantUML diagram: add a titled system boundary, place actors outside the boundary, label `<<include>>` and `<<extend>>` arrows clearly, confirm names match the text exactly, and write a short plain explanation beneath each diagram. *(All 4 rendered SVGs saved in `docs/diagrams/`.)*
 
-**Done when:** All 23 use cases and 4 PlantUML diagrams are complete, text matches diagram labels, and branch `docs/d4-use-cases` is pushed.
+**Status:** Complete and merged via PR `#3` (with `FR`/`NFR` links mapped, `UC-022` secondary actor aligned, and LF endings applied during integration).
 
 ---
 
@@ -288,27 +288,27 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Checklist for Data (`docs/DATA_AND_DATASETS.md`):**
 
-- [ ] Build a data dictionary for **every** data group in Section 15 of `guide/APP_OVERVIEW.md` (field name, data type, validation rule, source / whether optional or required).
-- [ ] Keep personal tables clearly separate from anonymous statistics tables per Section 14 (noting the isolated Admin database account that cannot read personal tables).
-- [ ] List all **15 receipt item fields** from Section 7.2 with exact names: `product_name`, `brand`, `canonical_product_type`, `merchant`, `date`, `quantity`, `unit`, `unit_price`, `discount`, `net_rate`, `line_total`, `category`, `category_level_account`, `receipt_id`, `original_text`.
-- [ ] Describe high-level relationships between data groups in text and a table (note that the full ERD belongs in `docs/DATABASE_DESIGN.md` later).
-- [ ] Document data integrity rules: amount above zero with up to 2 decimal places, no future dates, items plus tax/service/rounding/adjustments equal the bill total exactly, whole-bill discounts shared proportionally (leftover paisa to largest item), equal debits and credits in double-entry bookkeeping, unknown quantity never guessed as `1`, and distinct brands or pack sizes never merged.
-- [ ] Document retention and deletion rules: deleted items hidden immediately, live data and photos erased within 24 hours, deleted expenses and accounts leave Admin statistics within 24 hours, backups expire within 30 days, and chat history kept until the User deletes it or deletes their account.
-- [ ] Describe the **20 clear English printed receipts test set** and targets (at least 85% final totals and 70% item lines correct before edits). Mark source, licence and preparation as `TO BE DECIDED`.
-- [ ] Describe synthetic Admin demo data across areas such as DHA, Bahria Town and Johar Town, clearly labelled **Synthetic Demo Mode**.
-- [ ] State that the team does **not** train its own OCR or AI models.
-- [ ] Mark storage volume as `TO BE DECIDED` (note that 10 accounts with 1,000 expenses each is a test load target, not a storage estimate).
-- [ ] Add a standard metadata table (Version, Date, Status: `Draft`, Authors) at the top of `docs/DATA_AND_DATASETS.md`.
+- [x] Build a data dictionary for **every** data group in Section 15 of `guide/APP_OVERVIEW.md` (field name, data type, validation rule, source / whether optional or required).
+- [x] Keep personal tables clearly separate from anonymous statistics tables per Section 14 (noting the isolated Admin database account that cannot read personal tables).
+- [x] List all **15 receipt item fields** from Section 7.2 with exact names: `product_name`, `brand`, `canonical_product_type`, `merchant`, `date`, `quantity`, `unit`, `unit_price`, `discount`, `net_rate`, `line_total`, `category`, `category_level_account`, `receipt_id`, `original_text`.
+- [x] Describe high-level relationships between data groups in text and a table (note that the full ERD belongs in `docs/DATABASE_DESIGN.md` later).
+- [x] Document data integrity rules: amount above zero with up to 2 decimal places, no future dates, items plus tax/service/rounding/adjustments equal the bill total exactly, whole-bill discounts shared proportionally (leftover paisa to largest item), equal debits and credits in double-entry bookkeeping, unknown quantity never guessed as `1`, and distinct brands or pack sizes never merged.
+- [x] Document retention and deletion rules: deleted items hidden immediately, live data and photos erased within 24 hours, deleted expenses and accounts leave Admin statistics within 24 hours, backups expire within 30 days, and chat history kept until the User deletes it or deletes their account.
+- [x] Describe the **20 clear English printed receipts test set** and targets (at least 85% final totals and 70% item lines correct before edits). Mark source, licence and preparation as `TO BE DECIDED`.
+- [x] Describe synthetic Admin demo data across areas such as DHA, Bahria Town and Johar Town, clearly labelled **Synthetic Demo Mode**.
+- [x] State that the team does **not** train its own OCR or AI models.
+- [x] Mark storage volume as `TO BE DECIDED` (note that 10 accounts with 1,000 expenses each is a test load target, not a storage estimate).
+- [x] Add a standard metadata table (Version, Date, Status: `Draft`, Authors) at the top of `docs/DATA_AND_DATASETS.md`.
 
 **Checklist for Admin Dashboard Wireframes (`SC-013` to `SC-017`):**
 
-- [ ] Design desktop wireframes and clickable flow in Figma for `SC-013` to `SC-017`, linked to `UC-017` to `UC-023` (write `US: [mapped at merge]`).
-- [ ] On every chart and table, show all 4 required elements from Section 13.4: (1) short plain summary of the main point, (2) active filters and time period, (3) data coverage note (for example, "64% of receipts had an area"), and (4) clear privacy note when hidden for privacy (never shown as `0`).
-- [ ] Show the **Synthetic Demo Mode** label on demo data screens.
-- [ ] Confirm no Admin screen exposes an individual User's expenses, receipts, photos, notes, budgets, bills or chats.
-- [ ] Export screen images and write short explanations for Section 2 of `docs/UI_UX_DESIGN.md`.
+- [ ] Design desktop wireframes and clickable flow in Figma for `SC-013` to `SC-017`, linked to `UC-017` to `UC-023` (write `US: [mapped at merge]`). *(Markdown wireframes and `US-017` to `US-024` links done in `docs/UI_UX_DESIGN.md`; clickable Figma frames pending.)*
+- [x] On every chart and table, show all 4 required elements from Section 13.4: (1) short plain summary of the main point, (2) active filters and time period, (3) data coverage note (for example, "64% of receipts had an area"), and (4) clear privacy note when hidden for privacy (never shown as `0`).
+- [x] Show the **Synthetic Demo Mode** label on demo data screens.
+- [x] Confirm no Admin screen exposes an individual User's expenses, receipts, photos, notes, budgets, bills or chats.
+- [ ] Export screen images and write short explanations for Section 2 of `docs/UI_UX_DESIGN.md`. *(Screen explanations done in `docs/UI_UX_DESIGN.md`; Figma PNG exports pending.)*
 
-**Done when:** `docs/DATA_AND_DATASETS.md` is complete, all 5 Admin screens (`SC-013` to `SC-017`) are clickable in Figma and documented, and branch `docs/d4-data-and-admin-ui` is pushed.
+**Status:** `docs/DATA_AND_DATASETS.md` and `docs/UI_UX_DESIGN.md` Section 2 written and integrated on `develop`; clickable Figma frames and exported PNG screenshots pending shared Figma file.
 
 ---
 
@@ -347,27 +347,27 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Window:** Sunday 27 December, 4:00 pm to 8:00 pm.
 
-1. Review and merge the four Deliverable 4 pull requests (`docs/d4-srs-and-stories`, `docs/d4-use-cases`, `docs/d4-data-and-admin-ui`, `docs/d4-user-prototype`) into **`develop`**, assemble the four combined files in `docs/`, and then delete the four merged task branches:
+- [ ] Review and merge the four Deliverable 4 pull requests (`docs/d4-srs-and-stories`, `docs/d4-use-cases`, `docs/d4-data-and-admin-ui`, `docs/d4-user-prototype`) into **`develop`**, assemble the four combined files in `docs/`, and then delete the four merged task branches *(Aleeza PR `#2`, Khadijah PR `#3` and Saad's work merged; Zainab's `docs/d4-user-prototype` pending)*:
    - `docs/SRS.md` (from Aleeza)
    - `docs/USE_CASES_AND_USER_STORIES.md` (Khadijah's Section 1 + Aleeza's Section 2)
    - `docs/DATA_AND_DATASETS.md` (from Saad)
    - `docs/UI_UX_DESIGN.md` (Zainab's Section 1 + Saad's Section 2)
-2. Replace every `[mapped at merge]` placeholder with the real cross-linked IDs (`FR-AREA-###`, `UC-###`, `US-###`, `SC-###`).
-3. Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens:
+- [x] Replace every `[mapped at merge]` placeholder with the real cross-linked IDs (`FR-AREA-###`, `UC-###`, `US-###`, `SC-###`).
+- [x] Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens *(6 BRs, 72 FRs, 17 NFRs, 23 UCs, 24 USs, 17 SCs mapped; `SC-001` to `SC-012` prototype pending Zainab)*:
 
    | Requirement | Use Case | User Story | Data Group | Screen |
    | :--- | :--- | :--- | :--- | :--- |
    | `FR-ENTRY-001` | `UC-005` | `US-005` | Expense | `SC-004` |
    | `FR-OCR-001` | `UC-008` | `US-008` | Expense, Receipt item | `SC-005` |
 
-   *(Example rows only. Replace with the actual codes from Aleeza's `docs/SRS.md` during merge.)*
+   *(Example rows only. See `docs/TRACEABILITY_MATRIX.md` for the full matrix.)*
 
-4. Create `docs/DECISIONS_LOG.md` recording:
-   - Approval of screen codes `SC-001` to `SC-017`
-   - Approved software development process model (and increment mapping)
-   - Any changes confirmed during the Section 21 review of `guide/APP_OVERVIEW.md`
-5. Ensure every file in `docs/` starts with a standard metadata table (Version, Date, Status, Authors) and lists all open `TO BE DECIDED` questions together.
-6. After the Section 9 cross-review passes on `develop`, open a milestone Pull Request from `develop` into protected `main` (`base: main` <- `compare: develop`), obtain team approval, merge to `main` (keeping `develop`), and convert the approved Markdown to Word or PDF following Section 8 of `guide/DOCUMENTATION_STANDARD.md` (A4 portrait, Times New Roman 12 pt, cover page using `assets/bnu-logo/`, document control, Table of Contents, captions and page numbers, or university rules if different).
+- [x] Create `docs/DECISIONS_LOG.md` recording:
+   - Approval of screen codes `SC-001` to `SC-017` *(`DEC-001`, **Proposed**)*
+   - Approved software development process model (and increment mapping) *(`DEC-002`, **Proposed**)*
+   - Any changes confirmed during the Section 21 review of `guide/APP_OVERVIEW.md` *(indexed in Section 3)*
+- [x] Ensure every file in `docs/` starts with a standard metadata table (Version, Date, Status, Authors) and lists all open `TO BE DECIDED` questions together.
+- [ ] After the Section 9 cross-review passes on `develop`, open a milestone Pull Request from `develop` into protected `main` (`base: main` <- `compare: develop`), obtain team approval, merge to `main` (keeping `develop`), and convert the approved Markdown to Word or PDF following Section 8 of `guide/DOCUMENTATION_STANDARD.md` (A4 portrait, Times New Roman 12 pt, cover page using `assets/bnu-logo/`, document control, Table of Contents, captions and page numbers, or university rules if different).
 
 ---
 
@@ -386,12 +386,12 @@ Each member reviews another member's work (never only their own):
 
 ### Final Checks Before Submission
 
-- [ ] Every feature, limit and number matches `guide/APP_OVERVIEW.md`; no Section 17 Optional features slipped in.
-- [ ] The Admin role and Admin Dashboard appear in requirements, use cases, user stories, data and wireframes.
-- [ ] Zero em dashes (`U+2014`), zero repeated codes, consistent fixed terms and simple British English across all files.
-- [ ] Nothing is claimed as built, tested or measured without proof in the repository.
-- [ ] All `TO BE DECIDED` items are listed clearly for the team and supervisor.
-- [ ] All cross-links in `docs/TRACEABILITY_MATRIX.md` match the merged documents, with no `[mapped at merge]` placeholders left behind.
+- [x] Every feature, limit and number matches `guide/APP_OVERVIEW.md`; no Section 17 Optional features slipped in. *(Re-verify after Zainab's merge.)*
+- [x] The Admin role and Admin Dashboard appear in requirements, use cases, user stories, data and wireframes. *(Re-verify after Zainab's merge.)*
+- [x] Zero em dashes (`U+2014`), zero repeated codes, consistent fixed terms and simple British English across all files. *(Re-verify after Zainab's merge.)*
+- [x] Nothing is claimed as built, tested or measured without proof in the repository.
+- [x] All `TO BE DECIDED` items are listed clearly for the team and supervisor. *(Consolidated in `docs/DECISIONS_LOG.md` Section 3.)*
+- [x] All cross-links in `docs/TRACEABILITY_MATRIX.md` match the merged documents, with no `[mapped at merge]` placeholders left behind. *(Re-verify after Zainab's merge.)*
 - [ ] Team members have personally checked all diagrams, software model justifications, data rules and prototypes, as required by AI policy.
 - [ ] All six Deliverable 4 parts match the official marking sheet.
 - [ ] Word/PDF export follows Section 8 of `guide/DOCUMENTATION_STANDARD.md` (or university rules): Table of Contents, captions and page numbers updated, with no cut-off text, lonely headings or broken tables.
