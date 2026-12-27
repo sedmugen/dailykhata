@@ -115,7 +115,7 @@ See [`../CONTRIBUTING.md`](../CONTRIBUTING.md) for the full Git cheat sheet, VS 
 
 ### Already Done
 
-- [x] Shared Git repository (`project-part-I`) created with `main` and `develop` branches pushed on GitHub, branch protection enabled on `main`, and repository guides (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `LICENSE`, `.github/pull_request_template.md`).
+- [x] Shared Git repository (`dailykhata`) created with `main` and `develop` branches pushed on GitHub, branch protection enabled on `main`, and repository guides (`README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `LICENSE`, `.github/pull_request_template.md`).
 - [x] Superseded legacy deliverables removed and the three v1.0 base documents added in `guide/` (`APP_OVERVIEW.md`, `DOCUMENTATION_INDEX.md`, `DOCUMENTATION_STANDARD.md`).
 - [x] `docs/` folder created and populated with merged Deliverable 4 Markdown files (`SRS.md`, `USE_CASES_AND_USER_STORIES.md`, `DATA_AND_DATASETS.md`, `UI_UX_DESIGN.md`, `TRACEABILITY_MATRIX.md`, `DECISIONS_LOG.md`), and BNU logos placed in `assets/bnu-logo/`.
 - [x] Pre-locked Use Case table (`UC-001` to `UC-023`) and Screen table (`SC-001` to `SC-017`) defined in Section 6 of this plan so everyone can work in parallel.

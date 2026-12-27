@@ -84,7 +84,7 @@ Once the specification and design are ready, implementation follows the six-step
 ## Repository structure
 
 ```text
-project-part-I/
+dailykhata/
 |-- .github/
 |   `-- pull_request_template.md        Pull request review checklist
 |-- assets/
