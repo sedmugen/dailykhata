@@ -1,3 +1,11 @@
+# DailyKhata: Software Requirements Specification
+
+| Field | Details |
+| :--- | :--- |
+| **Version** | 0.1 |
+| **Date** | 26 December 2026 |
+| **Status** | Draft |
+| **Authors** | Aleeza Qaiser |
 ## 1. Business Requirements
 
 | Code | Business requirement | Source (`APP_OVERVIEW.md`) |
@@ -130,7 +138,7 @@
 | Statement | The system shall create a draft from a short typed note. |
 | Priority | Must Have |
 | Source | `APP_OVERVIEW.md`, Section 5 |
-| Acceptance criteria | 1. "Rickshaw 350 rupees" gives a draft with amount 350<br>2. "yesterday" is read in Asia/Karachi time<br>Error cases:<br>- If no amount can be read, the User is asked to enter it<br>- no amount is invented |
+| Acceptance criteria | 1. "Rickshaw 350 rupees" gives a draft with amount 350<br>2. "yesterday" is read in Asia/Karachi time<br>Error cases:<br>- If no amount can be read, the User is asked to enter it<br>- No amount is invented |
 
 **FR-ENTRY-003: Voice entry**
 
@@ -139,7 +147,7 @@
 | Statement | The system shall turn a spoken note into editable text and create a draft from it. |
 | Priority | Must Have |
 | Source | `APP_OVERVIEW.md`, Section 5 |
-| Acceptance criteria | 1. The User can correct the text before saving<br>Error cases:<br>- If speech cannot be turned into text, the User can retry or type the expense<br>- saved records are not affected |
+| Acceptance criteria | 1. The User can correct the text before saving<br>Error cases:<br>- If speech cannot be turned into text, the User can retry or type the expense<br>- Saved records are not affected |
 
 **FR-ENTRY-004: Draft review and Save**
 
@@ -443,7 +451,7 @@
 | Statement | The system shall answer questions about the User's past expenses, totals, comparisons, repeated or high spending, budgets and unpaid bills. |
 | Priority | Must Have |
 | Source | `APP_OVERVIEW.md`, Section 12 |
-| Acceptance criteria | 1. Follow-up questions use the earlier context<br>2. Only the User's own saved records are used<br>Error cases:<br>- Missing data is stated<br>- no number is invented |
+| Acceptance criteria | 1. Follow-up questions use the earlier context<br>2. Only the User's own saved records are used<br>Error cases:<br>- Missing data is stated<br>- No number is invented |
 
 **FR-AI-002: Price comparison and saving suggestions**
 
