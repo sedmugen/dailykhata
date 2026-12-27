@@ -2,7 +2,7 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 0.1 |
+| **Version** | 0.2 |
 | **Date** | 27 December 2026 |
 | **Status** | Draft |
 | **Authors** | Saad Mughal |
@@ -11,7 +11,7 @@
 
 This matrix links every requirement in [`SRS.md`](SRS.md) to its Use Case(s) and User Story(ies) in [`USE_CASES_AND_USER_STORIES.md`](USE_CASES_AND_USER_STORIES.md), its data group(s) in [`DATA_AND_DATASETS.md`](DATA_AND_DATASETS.md), its screen(s) in [`UI_UX_DESIGN.md`](UI_UX_DESIGN.md), and its source section in [`../guide/APP_OVERVIEW.md`](../guide/APP_OVERVIEW.md).
 
-**Screen status note:** Admin Dashboard screens (`SC-013` to `SC-017`) are wired in [`UI_UX_DESIGN.md`](UI_UX_DESIGN.md) Section 2. User app screens (`SC-001` to `SC-012`) use the pre-locked IDs from [`../guide/TEAM_PLAN.md`](../guide/TEAM_PLAN.md) Section 6.2; Zainab Ali Baig's Android wireframes and Figma prototype are pending merge into Section 1 of [`UI_UX_DESIGN.md`](UI_UX_DESIGN.md).
+**Screen status note:** Admin Dashboard screens (`SC-013` to `SC-017e` and edge-case screens `STATE-01` to `STATE-10`) are designed and wired in Figma and documented in [`UI_UX_DESIGN.md`](UI_UX_DESIGN.md) Section 2. User app screens (`SC-001` to `SC-012`) use the pre-locked IDs from [`../guide/TEAM_PLAN.md`](../guide/TEAM_PLAN.md) Section 6.2; Zainab Ali Baig's Android wireframes and Figma prototype are pending merge into Section 1 of [`UI_UX_DESIGN.md`](UI_UX_DESIGN.md).
 
 Test case (`TC-###`) columns will be added when `docs/TESTING_PLAN.md` is written.
 
@@ -26,7 +26,7 @@ Test case (`TC-###`) columns will be added when `docs/TESTING_PLAN.md` is writte
 | Non-Functional Requirements (`NFR-QUALITY-###`) | 17 | 17 | 0 | Complete |
 | Use Cases (`UC-001` to `UC-023`) | 23 | 23 | 0 | Complete |
 | User Stories (`US-001` to `US-024`) | 24 | 24 | 0 | Complete |
-| Screens (`SC-001` to `SC-017`) | 17 | 17 | 0 | Complete (`SC-001` to `SC-012` prototype pending Zainab) |
+| Screens (User App: `SC-001` to `SC-012`; Admin: `SC-013` to `SC-017e`, `STATE-01` to `STATE-10`) | 37 | 37 | 0 | Complete (`SC-001` to `SC-012` prototype pending Zainab; Admin 25-screen prototype complete in Figma) |
 
 ---
 
@@ -74,8 +74,8 @@ Test case (`TC-###`) columns will be added when `docs/TESTING_PLAN.md` is writte
 | `FR-OCR-004` | Receipt review | `UC-009` | `US-009` | Expense, Expense Analytics Details, Receipt Item | `SC-006` (pending) | 5.2 |
 | `FR-OCR-005` | Scan failure and timeout | `UC-008` | `US-008` | Expense | `SC-005` (pending) | 5.2, 16 |
 | `FR-CAT-001` | Category suggestion and confirmation | `UC-006`, `UC-009` | `US-006`, `US-009` | Expense, Receipt Item, Catalogues | `SC-006` (pending) | 5.2, 6 |
-| `FR-CAT-002` | Default categories | `UC-009`, `UC-021` | `US-009`, `US-021` | Catalogues (Categories) | `SC-006` (pending), `SC-017` | 6 |
-| `FR-COA-001` | Chart of Accounts | `UC-009`, `UC-021` | `US-009`, `US-021` | Catalogues (Chart of Accounts), Bookkeeping | `SC-017` (hidden from Users) | 6 |
+| `FR-CAT-002` | Default categories | `UC-009`, `UC-021` | `US-009`, `US-021` | Catalogues (Categories) | `SC-006` (pending), `SC-017a` | 6 |
+| `FR-COA-001` | Chart of Accounts | `UC-009`, `UC-021` | `US-009`, `US-021` | Catalogues (Chart of Accounts), Bookkeeping | `SC-017a` (hidden from Users) | 6 |
 | `FR-COA-002` | Double-entry record | `UC-009`, `UC-011` | `US-009`, `US-011` | Bookkeeping, Expense | Hidden from Users | 6, 8 |
 | `FR-LEDGER-001` | Expense history | `UC-010` | `US-010` | Expense | `SC-007` (pending) | 8 |
 | `FR-LEDGER-002` | Search and filter | `UC-010` | `US-010` | Expense, Receipt Item, Catalogues | `SC-007` (pending) | 8 |
@@ -97,26 +97,26 @@ Test case (`TC-###`) columns will be added when `docs/TESTING_PLAN.md` is writte
 | `FR-AI-003` | Limits of the assistant | `UC-016` | `US-016` | Chat | `SC-011` (pending) | 12 |
 | `FR-AI-004` | Chat history | `UC-016` | `US-016` | Chat | `SC-011` (pending) | 12, 15 |
 | `FR-AI-005` | Assistant failure | `UC-016` | `US-016` | Chat | `SC-011` (pending) | 16 |
-| `FR-ADMIN-001` | Admin accounts and login | `UC-017` | `US-017` | User Account (role=`admin`), Activity Log | `SC-013` | 3.2, 14 |
-| `FR-ADMIN-002` | Shared lists | `UC-021` | `US-021` | Catalogues, Activity Log | `SC-017` | 3.2, 15 |
-| `FR-ADMIN-003` | Account status | `UC-022` | `US-022` | User Account (basic fields), Activity Log | `SC-017` | 3.2 |
-| `FR-ADMIN-004` | Activity log | `UC-023` | `US-023` | Admin Operational Data (Activity Log) | `SC-017` | 14 |
-| `FR-ADMIN-005` | Platform health | `UC-018` | `US-018` | Expense Analytics Details, Anonymous Statistics | `SC-015` | 13.2 G |
-| `FR-ADMIN-006` | Privacy limits | `UC-018` | `US-024` | Admin Operational Data (Privacy Settings) | `SC-014` | 3.2, 14 |
-| `FR-ADMIN-007` | Synthetic Demo Mode | `UC-018` | `US-018` | Synthetic Admin Demo Dataset | `SC-014`, `SC-015`, `SC-016` | 20 |
-| `FR-ANLY-001` | Places | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-014` | 13.2 A |
-| `FR-ANLY-002` | Products and brands | `UC-018` | `US-018` | Anonymous Statistics (Item, Summary) | `SC-014` | 13.2 B |
-| `FR-ANLY-003` | Stores | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-014` | 13.2 C |
-| `FR-ANLY-004` | Time | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-015` | 13.2 D |
-| `FR-ANLY-005` | Spending and prices | `UC-018` | `US-018` | Anonymous Statistics (Basket, Item, Summary) | `SC-015` | 13.2 E |
-| `FR-ANLY-006` | Shopping habits | `UC-018` | `US-018` | Anonymous Statistics (Basket, Item, Summary) | `SC-015` | 13.2 F |
-| `FR-ANLY-007` | Chart information | `UC-018`, `UC-019` | `US-018`, `US-019` | Anonymous Statistics, Privacy Settings | `SC-014`, `SC-015`, `SC-016` | 13.4 |
-| `FR-ANLY-008` | Custom Explorer | `UC-019` | `US-019` | Anonymous Statistics, Saved Report Filters | `SC-016` | 13.3 |
-| `FR-ANLY-009` | Report export | `UC-020` | `US-020` | Anonymous Statistics, Activity Log | `SC-016` | 13.3 |
-| `FR-PRIV-001` | No personal access for Admins | `UC-017`, `UC-018`, `UC-022` | `US-018` | Personal vs Anonymous Zone Isolation | `SC-013` to `SC-017` | 3.2, 14 |
-| `FR-PRIV-002` | Minimum group size | `UC-018`, `UC-019`, `UC-020` | `US-018`, `US-019`, `US-020` | Anonymous Statistics, Privacy Settings | `SC-014`, `SC-015`, `SC-016` | 14 |
-| `FR-PRIV-003` | Protection from working out hidden values | `UC-018`, `UC-019`, `UC-020` | `US-018`, `US-019` | Anonymous Statistics, Privacy Settings | `SC-014`, `SC-015`, `SC-016` | 14 |
-| `FR-PRIV-004` | Anonymous statistics data | `UC-018`, `UC-020` | `US-018` | Anonymous Statistics (Basket, Item) | `SC-014`, `SC-015`, `SC-016` | 14 |
+| `FR-ADMIN-001` | Admin accounts and login | `UC-017` | `US-017` | User Account (role=`admin`), Activity Log | `SC-013`, `SC-017e`, `STATE-03`, `STATE-06` | 3.2, 14 |
+| `FR-ADMIN-002` | Shared lists | `UC-021` | `US-021` | Catalogues, Activity Log | `SC-017a`, `STATE-09` | 3.2, 15 |
+| `FR-ADMIN-003` | Account status | `UC-022` | `US-022` | User Account (basic fields), Activity Log | `SC-017b`, `STATE-04`, `STATE-09` | 3.2 |
+| `FR-ADMIN-004` | Activity log | `UC-023` | `US-023` | Admin Operational Data (Activity Log) | `SC-017c`, `STATE-04` | 14 |
+| `FR-ADMIN-005` | Platform health | `UC-018` | `US-018` | Expense Analytics Details, Anonymous Statistics | `SC-015d` | 13.2 G |
+| `FR-ADMIN-006` | Privacy limits | `UC-018` | `US-024` | Admin Operational Data (Privacy Settings) | `SC-017d`, `STATE-09` | 3.2, 14 |
+| `FR-ADMIN-007` | Synthetic Demo Mode | `UC-018` | `US-018` | Synthetic Admin Demo Dataset | `SC-014a` to `SC-016`, `SC-017e` | 20 |
+| `FR-ANLY-001` | Places | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-014a`, `SC-014b` | 13.2 A |
+| `FR-ANLY-002` | Products and brands | `UC-018` | `US-018` | Anonymous Statistics (Item, Summary) | `SC-014a`, `SC-014c` | 13.2 B |
+| `FR-ANLY-003` | Stores | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-014d` | 13.2 C |
+| `FR-ANLY-004` | Time | `UC-018` | `US-018` | Anonymous Statistics (Basket, Summary) | `SC-015a` | 13.2 D |
+| `FR-ANLY-005` | Spending and prices | `UC-018` | `US-018` | Anonymous Statistics (Basket, Item, Summary) | `SC-015b` | 13.2 E |
+| `FR-ANLY-006` | Shopping habits | `UC-018` | `US-018` | Anonymous Statistics (Basket, Item, Summary) | `SC-015c` | 13.2 F |
+| `FR-ANLY-007` | Chart information | `UC-018`, `UC-019` | `US-018`, `US-019` | Anonymous Statistics, Privacy Settings | `SC-014a` to `SC-016` | 13.4 |
+| `FR-ANLY-008` | Custom Explorer | `UC-019` | `US-019` | Anonymous Statistics, Saved Report Filters | `SC-016`, `STATE-01`, `STATE-07` | 13.3 |
+| `FR-ANLY-009` | Report export | `UC-020` | `US-020` | Anonymous Statistics, Activity Log | `SC-016`, `STATE-01`, `STATE-02`, `STATE-09` | 13.3 |
+| `FR-PRIV-001` | No personal access for Admins | `UC-017`, `UC-018`, `UC-022` | `US-018` | Personal vs Anonymous Zone Isolation | `SC-013` to `SC-017e`, `STATE-03`, `STATE-05`, `STATE-10` | 3.2, 14 |
+| `FR-PRIV-002` | Minimum group size | `UC-018`, `UC-019`, `UC-020` | `US-018`, `US-019`, `US-020` | Anonymous Statistics, Privacy Settings | `SC-014a` to `SC-016`, `SC-017d`, `STATE-01`, `STATE-02` | 14 |
+| `FR-PRIV-003` | Protection from working out hidden values | `UC-018`, `UC-019`, `UC-020` | `US-018`, `US-019` | Anonymous Statistics, Privacy Settings | `SC-014a` to `SC-016`, `SC-017d`, `STATE-01`, `STATE-07` | 14 |
+| `FR-PRIV-004` | Anonymous statistics data | `UC-018`, `UC-020` | `US-018` | Anonymous Statistics (Basket, Item) | `SC-014a` to `SC-016`, `SC-017d` | 14 |
 | `FR-PRIV-005` | Deleted data leaves statistics | `UC-004`, `UC-011` | `US-004` | Anonymous Statistics, Expense, User Account | `SC-007`, `SC-012` (pending) | 14 |
 | `FR-PRIV-006` | Outside services | `UC-007`, `UC-016` | `US-007` | Chat, Expense Analytics Details | `SC-004`, `SC-005`, `SC-011` (pending) | 16 |
 
@@ -129,12 +129,12 @@ Test case (`TC-###`) columns will be added when `docs/TESTING_PLAN.md` is writte
 | `NFR-SEC-001` | Password storage and length | `UC-003` | `US-003` | User Account | `SC-001`, `SC-002`, `SC-012` (pending) | 16 |
 | `NFR-SEC-002` | User session limits | `UC-002` | `US-002` | User Account | `SC-002` (pending) | 16 |
 | `NFR-SEC-003` | Login protection | `UC-002` | `US-002` | User Account | `SC-002` (pending) | 16 |
-| `NFR-SEC-004` | Data in transit, code and logs | `UC-002`, `UC-023` | `US-002` | All groups, Activity Log | `SC-002` (pending), `SC-013`, `SC-017` | 16 |
+| `NFR-SEC-004` | Data in transit, code and logs | `UC-002`, `UC-023` | `US-002` | All groups, Activity Log | `SC-002` (pending), `SC-013`, `SC-017c`, `SC-017e` | 16 |
 | `NFR-SEC-005` | Upload and isolation safety | `UC-008`, `UC-016` | `US-008` | Expense, Receipt Item, Chat | `SC-005`, `SC-011` (pending) | 16 |
-| `NFR-SEC-006` | Admin session and query limits | `UC-017` | `US-017` | User Account (role=`admin`), Activity Log | `SC-013` | 14, 16 |
+| `NFR-SEC-006` | Admin session and query limits | `UC-017` | `US-017` | User Account (role=`admin`), Activity Log | `SC-013`, `SC-017e`, `STATE-03`, `STATE-06`, `STATE-07` | 14, 16 |
 | `NFR-PERF-001` | Response time | `UC-010` | `US-010` | Load target (10 x 1,000 expenses) | `SC-003`, `SC-007` (pending) | 16 |
 | `NFR-PERF-002` | Outside service feedback | `UC-008`, `UC-016` | `US-008` | Expense, Chat | `SC-005`, `SC-011` (pending) | 16 |
-| `NFR-PERF-003` | Admin chart summaries | `UC-018` | `US-018` | Pre-aggregated Daily Summary | `SC-014`, `SC-015` | 16 |
+| `NFR-PERF-003` | Admin chart summaries | `UC-018` | `US-018` | Pre-aggregated Daily Summary | `SC-014a` to `SC-015d`, `STATE-08` | 16 |
 | `NFR-PERF-004` | Receipt reading accuracy | `UC-008` | `US-008` | 20-Receipt Test Set | `SC-005` (pending) | 16 |
 | `NFR-USAB-001` | Task completion | `UC-005` | `US-005` | 5-user trial target | `SC-004`, `SC-006`, `SC-007` (pending) | 16 |
 | `NFR-USAB-002` | Screen size and text | `UC-010` | `US-010` | Android UI layout | `SC-001` to `SC-012` (pending) | 16 |
