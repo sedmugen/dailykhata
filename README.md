@@ -89,8 +89,8 @@ project-part-I/
 |   `-- pull_request_template.md        Pull request review checklist
 |-- assets/
 |   `-- bnu-logo/                        Beaconhouse National University logo assets
-|       |-- BNU Logo XXL Black smol@0.1x.png
-|       `-- BNU Logo XXL White smol@0.1x.png
+|       |-- bnu-logo-black.png
+|       `-- bnu-logo-white.png
 |-- docs/                                Planned location for the 18 specification and design docs (currently empty)
 |-- guide/                               Base project authority documents and D4 work plan
 |   |-- APP_OVERVIEW.md                  Sole source of truth for product scope and rules
