@@ -3,8 +3,8 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 0.2 |
-| **Date** | 27 December 2026 |
+| **Version** | 0.3 |
+| **Date** | 30 December 2026 |
 | **Status** | Draft |
 | **Authors** | Khadijah Zahoor, Aleeza Qaiser |
 
@@ -1137,15 +1137,59 @@ The following four UML use case diagrams represent the functional scope of Daily
 title DailyKhata - Account Use Cases
 
 left to right direction
-skinparam packageStyle rectangle
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName "Segoe UI, Helvetica, Arial, sans-serif"
+skinparam defaultFontSize 13
+skinparam defaultFontColor #171A19
+skinparam titleFontSize 16
+skinparam titleFontStyle bold
+skinparam titleFontColor #171A19
+skinparam padding 6
+skinparam nodesep 20
+skinparam ranksep 60
+skinparam actorStyle awesome
+
+skinparam rectangle {
+    BackgroundColor #F8F7F4
+    BorderColor #0F5C4A
+    BorderThickness 1.5
+    FontColor #0F5C4A
+    FontStyle bold
+}
+skinparam usecase {
+    BackgroundColor #FFFFFF
+    BorderColor #0F5C4A
+    BorderThickness 1.25
+    FontColor #171A19
+    ArrowColor #525A57
+}
+skinparam actor {
+    BackgroundColor #E8F2EE
+    BorderColor #0F5C4A
+    FontColor #171A19
+    FontStyle bold
+}
+skinparam actor<<external>> {
+    BackgroundColor #F1EFEA
+    BorderColor #626A66
+    FontColor #525A57
+    FontStyle plain
+}
+skinparam note {
+    BackgroundColor #FDF3E3
+    BorderColor #C98A2E
+    FontColor #171A19
+    FontSize 11
+}
 
 actor "User" as User
-actor "Email service\n(Proposed)" as Email
+actor "Email service\n(Proposed)" as Email <<external>>
 
 rectangle "DailyKhata - Account" {
     usecase "UC-001\nRegister with consent" as UC001
-    usecase "UC-002\nLog in and log out" as UC002
+    usecase "UC-002\nLog in, log out\nand reset password" as UC002
     usecase "UC-003\nManage account" as UC003
     usecase "UC-004\nDelete account" as UC004
 }
@@ -1156,6 +1200,7 @@ User -- UC003
 User -- UC004
 
 UC001 -- Email
+UC002 -- Email
 UC003 -- Email
 
 @enduml
@@ -1165,7 +1210,7 @@ UC003 -- Email
 
 **Figure 1: Account Use Case Diagram**
 
-This diagram represents account registration, consent, authentication, account management and account deletion. The proposed Email service supports email verification and password reset.
+This diagram represents account registration, consent, authentication, account management and account deletion. The proposed Email service supports email verification (`UC-001`), forgotten password reset from log in (`UC-002`, `FR-AUTH-010`, `DEC-006`) and account-initiated password reset (`UC-003`).
 
 
 #### 1.7.2 Expense Entry Use Case Diagram
@@ -1175,12 +1220,56 @@ This diagram represents account registration, consent, authentication, account m
 title DailyKhata - Expense Entry Use Cases
 
 left to right direction
-skinparam packageStyle rectangle
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName "Segoe UI, Helvetica, Arial, sans-serif"
+skinparam defaultFontSize 13
+skinparam defaultFontColor #171A19
+skinparam titleFontSize 16
+skinparam titleFontStyle bold
+skinparam titleFontColor #171A19
+skinparam padding 6
+skinparam nodesep 20
+skinparam ranksep 60
+skinparam actorStyle awesome
+
+skinparam rectangle {
+    BackgroundColor #F8F7F4
+    BorderColor #0F5C4A
+    BorderThickness 1.5
+    FontColor #0F5C4A
+    FontStyle bold
+}
+skinparam usecase {
+    BackgroundColor #FFFFFF
+    BorderColor #0F5C4A
+    BorderThickness 1.25
+    FontColor #171A19
+    ArrowColor #525A57
+}
+skinparam actor {
+    BackgroundColor #E8F2EE
+    BorderColor #0F5C4A
+    FontColor #171A19
+    FontStyle bold
+}
+skinparam actor<<external>> {
+    BackgroundColor #F1EFEA
+    BorderColor #626A66
+    FontColor #525A57
+    FontStyle plain
+}
+skinparam note {
+    BackgroundColor #FDF3E3
+    BorderColor #C98A2E
+    FontColor #171A19
+    FontSize 11
+}
 
 actor "User" as User
-actor "Voice-to-text service" as Voice
-actor "OCR service" as OCR
+actor "Voice-to-text\nservice" as Voice <<external>>
+actor "OCR service" as OCR <<external>>
 
 rectangle "DailyKhata - Expense Entry" {
     usecase "UC-005\nAdd expense manually" as UC005
@@ -1194,15 +1283,14 @@ User -- UC005
 User -- UC006
 User -- UC007
 User -- UC008
-User -- UC009
-
-UC007 -- Voice
-UC008 -- OCR
 
 UC005 ..> UC009 : <<include>>
 UC006 ..> UC009 : <<include>>
 UC007 ..> UC009 : <<include>>
 UC008 ..> UC009 : <<include>>
+
+UC007 -- Voice
+UC008 -- OCR
 
 @enduml
 ```
@@ -1221,20 +1309,64 @@ This diagram represents manual, quick text, voice and receipt-based expense entr
 title DailyKhata - Tracking and Help Use Cases
 
 left to right direction
-skinparam packageStyle rectangle
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName "Segoe UI, Helvetica, Arial, sans-serif"
+skinparam defaultFontSize 13
+skinparam defaultFontColor #171A19
+skinparam titleFontSize 16
+skinparam titleFontStyle bold
+skinparam titleFontColor #171A19
+skinparam padding 6
+skinparam nodesep 20
+skinparam ranksep 60
+skinparam actorStyle awesome
+
+skinparam rectangle {
+    BackgroundColor #F8F7F4
+    BorderColor #0F5C4A
+    BorderThickness 1.5
+    FontColor #0F5C4A
+    FontStyle bold
+}
+skinparam usecase {
+    BackgroundColor #FFFFFF
+    BorderColor #0F5C4A
+    BorderThickness 1.25
+    FontColor #171A19
+    ArrowColor #525A57
+}
+skinparam actor {
+    BackgroundColor #E8F2EE
+    BorderColor #0F5C4A
+    FontColor #171A19
+    FontStyle bold
+}
+skinparam actor<<external>> {
+    BackgroundColor #F1EFEA
+    BorderColor #626A66
+    FontColor #525A57
+    FontStyle plain
+}
+skinparam note {
+    BackgroundColor #FDF3E3
+    BorderColor #C98A2E
+    FontColor #171A19
+    FontSize 11
+}
 
 actor "User" as User
-actor "AI service" as AI
+actor "AI service" as AI <<external>>
 
 rectangle "DailyKhata - Tracking and Help" {
-    usecase "UC-010\nView home, history and search" as UC010
+    usecase "UC-010\nView home, history\nand search" as UC010
     usecase "UC-011\nEdit or delete expense" as UC011
     usecase "UC-012\nView Product Ledger" as UC012
     usecase "UC-013\nManage budgets" as UC013
     usecase "UC-014\nManage upcoming bills" as UC014
     usecase "UC-015\nMark bill as paid" as UC015
-    usecase "UC-016\nAsk Personal Money Assistant" as UC016
+    usecase "UC-016\nAsk Personal Money\nAssistant" as UC016
     usecase "UC-009\nReview and save draft" as UC009
 }
 
@@ -1247,7 +1379,6 @@ User -- UC015
 User -- UC016
 
 UC015 ..> UC009 : <<include>>
-
 UC016 -- AI
 
 @enduml
@@ -1266,43 +1397,88 @@ The Personal Money Assistant uses the AI service to answer questions based on th
 
 ```plantuml
 @startuml
-title DailyKhata - Admin Use Cases
+title DailyKhata - Admin Dashboard Use Cases
 
 left to right direction
-skinparam packageStyle rectangle
+skinparam backgroundColor #FFFFFF
 skinparam shadowing false
+skinparam roundCorner 12
+skinparam defaultFontName "Segoe UI, Helvetica, Arial, sans-serif"
+skinparam defaultFontSize 13
+skinparam defaultFontColor #171A19
+skinparam titleFontSize 16
+skinparam titleFontStyle bold
+skinparam titleFontColor #171A19
+skinparam padding 6
+skinparam nodesep 20
+skinparam ranksep 60
+skinparam actorStyle awesome
+
+skinparam rectangle {
+    BackgroundColor #F8F7F4
+    BorderColor #0F5C4A
+    BorderThickness 1.5
+    FontColor #0F5C4A
+    FontStyle bold
+}
+skinparam usecase {
+    BackgroundColor #FFFFFF
+    BorderColor #0F5C4A
+    BorderThickness 1.25
+    FontColor #171A19
+    ArrowColor #525A57
+}
+skinparam actor {
+    BackgroundColor #E8F2EE
+    BorderColor #0F5C4A
+    FontColor #171A19
+    FontStyle bold
+}
+skinparam actor<<external>> {
+    BackgroundColor #F1EFEA
+    BorderColor #626A66
+    FontColor #525A57
+    FontStyle plain
+}
+skinparam note {
+    BackgroundColor #FDF3E3
+    BorderColor #C98A2E
+    FontColor #171A19
+    FontSize 11
+}
 
 actor "Admin" as Admin
+actor "Email service\n(Proposed)" as Email <<external>>
 
 rectangle "DailyKhata - Admin Dashboard" {
     usecase "UC-017\nLog in as Admin" as UC017
+    usecase "UC-023\nView activity log" as UC023
     usecase "UC-018\nView group statistics\nand platform health" as UC018
-    usecase "UC-019\nBuild Custom Explorer report" as UC019
-    usecase "UC-020\nExport report" as UC020
+    usecase "UC-019\nBuild Custom Explorer\nreport" as UC019
+    usecase "UC-020\nExport report\n(CSV / PDF)" as UC020
     usecase "UC-021\nManage shared lists" as UC021
     usecase "UC-022\nManage account status" as UC022
-    usecase "UC-023\nView activity log" as UC023
 }
 
 Admin -- UC017
+Admin -- UC023
 Admin -- UC018
 Admin -- UC019
-Admin -- UC020
 Admin -- UC021
 Admin -- UC022
-Admin -- UC023
 
-UC020 ..> UC019 : <<extend>>
+UC019 <.. UC020 : <<extend>>
+UC022 -- Email
 
 note right of UC018
-    Anonymous group statistics only.
-    All analytics must satisfy
-    the configured privacy rules.
+  Anonymous group statistics only.
+  Includes raising privacy limits
+  (FR-ADMIN-006 / US-024, floor >= 5).
 end note
 
 note right of UC020
-    CSV and PDF exports follow
-    the same privacy rules.
+  CSV and PDF exports pass through
+  the same privacy checkpoint.
 end note
 
 @enduml
@@ -1314,7 +1490,7 @@ end note
 
 This diagram represents Admin authentication, group analytics, Custom Explorer, report exports, catalogue management, account status management and the Audit Log.
 
-UC-020 extends UC-019 because exporting is an optional action when building a Custom Explorer report. All analytics and exports must pass through the privacy service. The Admin cannot access individual User financial records.
+UC-020 extends UC-019 because exporting is an optional action when building a Custom Explorer report. All analytics and exports must pass through the privacy service. Raising privacy limits (`FR-ADMIN-006` / `US-024`, floor >= 5) is noted on UC-018 pending a team decision on whether it requires a separate use case (`DEC-006`). The proposed Email service supports Admin-initiated password resets on UC-022 (`DEC-003`). The Admin cannot access individual User financial records.
 
 
 ### 1.8 Use Case Relationship Summary
