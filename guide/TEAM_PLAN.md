@@ -2,8 +2,8 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 2.2 |
-| **Date** | 29 December 2026 |
+| **Version** | 2.3 |
+| **Date** | 30 December 2026 |
 | **Status** | Draft |
 | **Authors** | Khadijah Zahoor, Aleeza Qaiser, Saad Mughal, Zainab Ali Baig |
 | **Supervisor** | Nouman Ali |
@@ -306,9 +306,9 @@ Each package below is self-contained. Follow your own section without waiting on
 - [x] On every chart and table, show all 4 required elements from Section 13.4: (1) short plain summary of the main point, (2) active filters and time period, (3) data coverage note (for example, "64% of receipts had an area"), and (4) clear privacy note when hidden for privacy (never shown as `0`).
 - [x] Show the **Synthetic Demo Mode** label on demo data screens.
 - [x] Confirm no Admin screen exposes an individual User's expenses, receipts, photos, notes, budgets, bills or chats.
-- [ ] Export screen images and write short explanations for Section 2 of `docs/UI_UX_DESIGN.md`. *(Screen explanations done in `docs/UI_UX_DESIGN.md`; Figma PNG exports pending.)*
+- [x] Export screen images and write short explanations for Section 2 of `docs/UI_UX_DESIGN.md`. *(All 25 Admin frames exported as 7 PNG contact sheets in `docs/images/admin-dashboard/` and embedded as Figures 16 to 22.)*
 
-**Status:** `docs/DATA_AND_DATASETS.md` and `docs/UI_UX_DESIGN.md` Section 2 written and integrated on `develop`; clickable frames are in the shared Figma file. Exported PNG screenshots are still pending.
+**Status:** Complete on `develop`. `docs/DATA_AND_DATASETS.md` and `docs/UI_UX_DESIGN.md` Section 2 are written, clickable frames are in the shared Figma file, and 7 exported Admin PNG contact sheets are embedded in `docs/images/admin-dashboard/`.
 
 ---
 
@@ -347,13 +347,13 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Window:** Sunday 27 December, 4:00 pm to 8:00 pm.
 
-- [ ] Review and merge the four Deliverable 4 pull requests (`docs/d4-srs-and-stories`, `docs/d4-use-cases`, `docs/d4-data-and-admin-ui`, `docs/d4-user-prototype`) into **`develop`**, assemble the four combined files in `docs/`, and then delete the four merged task branches *(Aleeza PR `#2`, Khadijah PR `#3` and Saad's work merged; Zainab's `docs/d4-user-prototype` pending)*:
+- [x] Review and merge the four Deliverable 4 pull requests (`docs/d4-srs-and-stories`, `docs/d4-use-cases`, `docs/d4-data-and-admin-ui`, `docs/d4-user-prototype`) into **`develop`**, and assemble the four combined files in `docs/` *(Aleeza PR `#2`, Khadijah PR `#3`, Saad PR `#4` and Zainab PR `#5` all merged into `develop`; branch cleanup optional)*:
    - `docs/SRS.md` (from Aleeza)
    - `docs/USE_CASES_AND_USER_STORIES.md` (Khadijah's Section 1 + Aleeza's Section 2)
    - `docs/DATA_AND_DATASETS.md` (from Saad)
    - `docs/UI_UX_DESIGN.md` (Zainab's Section 1 + Saad's Section 2)
 - [x] Replace every `[mapped at merge]` placeholder with the real cross-linked IDs (`FR-AREA-###`, `UC-###`, `US-###`, `SC-###`).
-- [x] Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens *(6 BRs, 72 FRs, 17 NFRs, 23 UCs, 24 USs, 17 SCs mapped; both prototypes are in the shared Figma file)*:
+- [x] Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens *(6 BRs, 72 FRs, 17 NFRs, 23 UCs, 24 USs, 37 mapped screens [12 User App, 15 Admin core, 10 Admin edge states]; both prototypes are in the shared Figma file)*:
 
    | Requirement | Use Case | User Story | Data Group | Screen |
    | :--- | :--- | :--- | :--- | :--- |

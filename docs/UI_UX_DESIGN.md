@@ -2,8 +2,8 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 0.4 |
-| **Date** | 29 December 2026 |
+| **Version** | 0.5 |
+| **Date** | 30 December 2026 |
 | **Status** | Draft |
 | **Authors** | Zainab Ali Baig (Section 1), Saad Mughal (Section 2) |
 
@@ -23,9 +23,9 @@ The visual style is the same **Ledger Craft** direction (**Proposed**) as the Ad
 
 ### 1.1 Screen Inventory
 
-Table U1 links each screen code to its frames, use cases and user stories.
+Table 1 links each screen code to its frames, use cases and user stories.
 
-**Table U1: User App Screen Inventory**
+**Table 1: User App Screen Inventory**
 
 | Code | Screen | Frames | Linked UC(s) | Linked US(s) | `APP_OVERVIEW.md` |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -44,7 +44,7 @@ Table U1 links each screen code to its frames, use cases and user stories.
 
 ### 1.2 Navigation Flow
 
-Figure U1 shows the main paths. Five tabs stay at the bottom of the main screens: Home, History, Add, Budgets and Assistant. The round button at the top right opens Account. Every way of adding an expense, including a paid bill, goes through a Draft first.
+Figure 1 shows the main paths. Five tabs stay at the bottom of the main screens: Home, History, Add, Budgets and Assistant. The round button at the top right opens Account. Every way of adding an expense, including a paid bill, goes through a Draft first.
 
 ```mermaid
 flowchart LR
@@ -63,7 +63,7 @@ flowchart LR
     S12 -->|Log out| S2
 ```
 
-**Figure U1: User App Navigation Flow**
+**Figure 1: User App Navigation Flow**
 
 ### 1.3 Screen Notes
 
@@ -73,7 +73,7 @@ The User enters a display name, email and password. The next screen has a privac
 
 ![SC-001 Register and consent screens](images/user-app/sc-001.png)
 
-**Figure U2: `SC-001` Register and Consent**
+**Figure 2: `SC-001` Register and Consent**
 
 #### `SC-002`: Verify, log in and reset password
 
@@ -81,7 +81,7 @@ The log in error does not say whether the email or the password was wrong. After
 
 ![SC-002 Verification, log in and reset screens](images/user-app/sc-002.png)
 
-**Figure U3: `SC-002` Email Verification, Log In and Password Reset**
+**Figure 3: `SC-002` Email Verification, Log In and Password Reset**
 
 #### `SC-003`: Home
 
@@ -89,7 +89,7 @@ Home shows Available to spend, budget status, upcoming bills, this month's total
 
 ![SC-003 Home screens](images/user-app/sc-003.png)
 
-**Figure U4: `SC-003` Home**
+**Figure 4: `SC-003` Home**
 
 #### `SC-004`: Form, quick text and voice
 
@@ -97,7 +97,7 @@ The four choices at the top switch between the ways to add an expense. A zero am
 
 ![SC-004 Expense entry screens](images/user-app/sc-004.png)
 
-**Figure U5: `SC-004` Manual, Quick Text and Voice Entry**
+**Figure 5: `SC-004` Manual, Quick Text and Voice Entry**
 
 #### `SC-005`: Scan receipt
 
@@ -105,7 +105,7 @@ The User takes a photo or uploads a `JPEG` or `PNG` picture of up to 10 MB. The 
 
 ![SC-005 Receipt capture screens](images/user-app/sc-005.png)
 
-**Figure U6: `SC-005` Receipt Capture and Loading**
+**Figure 6: `SC-005` Receipt Capture and Loading**
 
 #### `SC-006`: Draft review
 
@@ -113,7 +113,7 @@ A **Draft, not saved** label stays at the top. Unsure values are marked, every i
 
 ![SC-006 Draft review screens](images/user-app/sc-006.png)
 
-**Figure U7: `SC-006` Draft Review**
+**Figure 7: `SC-006` Draft Review**
 
 #### `SC-007`: History
 
@@ -121,7 +121,7 @@ Expenses are listed newest first. Filters cover dates, category (including items
 
 ![SC-007 History screens](images/user-app/sc-007.png)
 
-**Figure U8: `SC-007` History, Search, Edit and Delete**
+**Figure 8: `SC-007` History, Search, Edit and Delete**
 
 #### `SC-008`: Product Ledger
 
@@ -129,7 +129,7 @@ The Product Ledger lists past purchases with the price after discount. Different
 
 ![SC-008 Product Ledger screens](images/user-app/sc-008.png)
 
-**Figure U9: `SC-008` Product Ledger**
+**Figure 9: `SC-008` Product Ledger**
 
 #### `SC-009`: Budgets and Available to spend
 
@@ -137,7 +137,7 @@ Each budget shows the amount spent, amount left, percentage used and unpaid bill
 
 ![SC-009 Budget screens](images/user-app/sc-009.png)
 
-**Figure U10: `SC-009` Budgets and Available to Spend**
+**Figure 10: `SC-009` Budgets and Available to Spend**
 
 #### `SC-010`: Upcoming bills
 
@@ -145,7 +145,7 @@ Bills are grouped as overdue, this month and later. Bills due in a later month d
 
 ![SC-010 Upcoming bill screens](images/user-app/sc-010.png)
 
-**Figure U11: `SC-010` Upcoming Bills and Mark as Paid**
+**Figure 11: `SC-010` Upcoming Bills and Mark as Paid**
 
 #### `SC-011`: Personal Money Assistant
 
@@ -153,7 +153,7 @@ Answers are split into **Fact**, **Calculation** and **Suggestion**. When data i
 
 ![SC-011 Personal Money Assistant screens](images/user-app/sc-011.png)
 
-**Figure U12: `SC-011` Personal Money Assistant**
+**Figure 12: `SC-011` Personal Money Assistant**
 
 #### `SC-012`: Account
 
@@ -161,13 +161,13 @@ The User can change the display name, default month, home city and area, and pas
 
 ![SC-012 Account screens](images/user-app/sc-012.png)
 
-**Figure U13: `SC-012` Account and Account Deletion**
+**Figure 13: `SC-012` Account and Account Deletion**
 
 ### 1.4 Required States
 
-Table U2 shows where each state required by the team plan can be seen.
+Table 2 shows where each state required by the team plan can be seen.
 
-**Table U2: Required States**
+**Table 2: Required States**
 
 | State | Frame(s) |
 | :--- | :--- |
@@ -187,11 +187,13 @@ Four busy screens were redrawn with text at 150%: consent, Home, form errors and
 
 ![Four screens at 150% text size](images/user-app/text-150.png)
 
-**Figure U14: Screens at 150% Text Size**
+**Figure 14: Screens at 150% Text Size**
 
 ### 1.6 Open Questions
 
-The screens show one possible answer to each question below so that the flow can be clicked. The team still needs to decide.
+Table 3 lists open questions where the prototype shows one possible answer so the flow can be clicked. The team still needs to decide.
+
+**Table 3: User App Open Questions**
 
 | Question | Shown in the prototype |
 | :--- | :--- |
@@ -213,16 +215,16 @@ Nothing described in this section is built in application code yet. All layouts 
 - **Figma File (shared with the User app):** [DailyKhata](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5)
 - **Design System Page:** [`01 Design System`](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5?node-id=6-35)
 - **Prototype Page:** [`03 Admin Dashboard (1440px)`](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5?node-id=20-2)
-- **Prototype Start Node:** [`SC-013`: Admin Sign In](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5?node-id=21-153) (Flow: `DailyKhata Admin Dashboard`, `25` screens, `329` clickable interactions, `DISSOLVE 0.15s EASE_OUT`)
+- **Prototype Start Node:** [`SC-013`: Admin Sign In](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5?node-id=21-153) (Flow: `DailyKhata Admin Dashboard`, `25` screens, `511` total links including `329` on screen frames and `182` inside `AdminSidebar`, `DISSOLVE 0.15s EASE_OUT`)
 - **Scope Boundary:** The Android User app (`SC-001` to `SC-012`) is designed by Zainab Ali Baig on its own page of the same Figma file and is described in Section 1.
 
 ### 2.1 Visual Design Direction and Design System (`Ledger Craft`, **Proposed**)
 
 The **Ledger Craft** visual direction (**Proposed**, pending formal team and supervisor sign-off) avoids generic gradients and heavy shadows in favour of flat hairline borders, warm paper contrast, a grounded dark slate navigation rail, and tabular monospace figures inspired by real accounting ledgers.
 
-Table 1 lists the core semantic colour tokens configured in the Figma `Semantic` variable collection (`01 Design System`).
+Table 4 lists the core semantic colour tokens configured in the Figma `Semantic` variable collection (`01 Design System`).
 
-**Table 1: Core Colour Tokens (Shared by Both Products, Proposed)**
+**Table 4: Core Colour Tokens (Shared by Both Products, Proposed)**
 
 | Token | Value | Usage |
 | :--- | :--- | :--- |
@@ -242,9 +244,9 @@ Table 1 lists the core semantic colour tokens configured in the Figma `Semantic`
 | `text/muted` | `#626A66` | Captions, metadata, coverage lines and footer notices. At least `4.5:1` contrast on the light backgrounds above |
 | `chart/heat-1` to `chart/heat-4` | `#DCEBE6`, `#A7D0C4`, `#69AF9B`, `#1B7B66` | Low to high steps of the `SC-015a` heat map |
 
-Table 2 summarises the typography styles, layout spacing, corner radii and reusable Figma components shared across all `25` screens.
+Table 5 summarises the typography styles, layout spacing, corner radii and reusable Figma components shared across all `25` screens.
 
-**Table 2: Typography, Layout Rules and Reusable Components**
+**Table 5: Typography, Layout Rules and Reusable Components**
 
 | Category | Specification | Notes |
 | :--- | :--- | :--- |
@@ -257,7 +259,7 @@ Table 2 summarises the typography styles, layout spacing, corner radii and reusa
 
 ### 2.2 Navigation Flow and Privacy Boundary
 
-Figure 1 shows how an **Admin** authenticates through the two-step sign-in screen (`SC-013`), enters the persistent desktop shell (`13` left-rail views plus the top-right `SM Admin` profile cluster), switches to account settings or any edge-case screen (`SC-017e` and `STATE-01` to `STATE-10`), and reads only pre-aggregated anonymous summaries verified by the single privacy checkpoint while every action is written to the immutable Audit Log.
+Figure 15 shows how an **Admin** authenticates through the two-step sign-in screen (`SC-013`), enters the persistent desktop shell (`13` left-rail views plus the top-right `SM Admin` profile cluster), switches to account settings or any edge-case screen (`SC-017e` and `STATE-01` to `STATE-10`), and reads only pre-aggregated anonymous summaries verified by the single privacy checkpoint while every action is written to the immutable Audit Log.
 
 ```mermaid
 flowchart LR
@@ -280,15 +282,15 @@ flowchart LR
     S17e --> Audit
 ```
 
-**Figure 1: Admin Dashboard Desktop Navigation, Settings and Privacy Boundary**
+**Figure 15: Admin Dashboard Desktop Navigation, Settings and Privacy Boundary**
 
 **Hard separation guarantee:** No Admin screen or API can read an individual User's expenses, receipts, photos, notes, budgets, upcoming bills or chats. Requests from Admin logins to personal User endpoints return `403 Forbidden` (`FR-PRIV-001`). The Admin Dashboard reads isolated, daily pre-aggregated anonymous summary tables using a separate read-only database account.
 
 ### 2.3 Mandatory 4-Element Chart Card Standard (`FR-ANLY-007`)
 
-Every chart and table on `SC-014a` to `SC-014d`, `SC-015a` to `SC-015d` and `SC-016` includes the four mandatory elements defined in Section 13.4 of [`../guide/APP_OVERVIEW.md`](../guide/APP_OVERVIEW.md), summarised in Table 3.
+Every chart and table on `SC-014a` to `SC-014d`, `SC-015a` to `SC-015d` and `SC-016` includes the four mandatory elements defined in Section 13.4 of [`../guide/APP_OVERVIEW.md`](../guide/APP_OVERVIEW.md), summarised in Table 6.
 
-**Table 3: Mandatory Elements on Every Admin Chart and Table Card**
+**Table 6: Mandatory Elements on Every Admin Chart and Table Card**
 
 | # | Element | Purpose | Example from Prototype |
 | :--- | :--- | :--- | :--- |
@@ -301,9 +303,9 @@ Whenever generated sample data is shown (Lahore areas DHA Lahore, Bahria Town an
 
 ### 2.4 Admin Dashboard Core Screen Inventory (`SC-013` to `SC-017e`)
 
-Table 4 maps all **15 core desktop screens** in the Figma prototype to their deep links, Use Cases, User Stories, requirements and source sections in `guide/APP_OVERVIEW.md`.
+Table 7 maps all **15 core desktop screens** in the Figma prototype to their deep links, Use Cases, User Stories, requirements and source sections in `guide/APP_OVERVIEW.md`.
 
-**Table 4: Admin Dashboard Core Screen Inventory (15 Screens)**
+**Table 7: Admin Dashboard Core Screen Inventory (15 Screens)**
 
 | Code | Screen | Figma Link | Linked UC(s) | Linked US(s) | Linked Requirements | `APP_OVERVIEW.md` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -357,9 +359,9 @@ Table 4 maps all **15 core desktop screens** in the Figma prototype to their dee
 
 ### 2.6 System, Error, Empty, Loading and Edge-Case Screens (`STATE-01` to `STATE-10`)
 
-Table 5 documents all **10 edge-case and system state screens** designed on page `03 Admin Dashboard (1440px)` and reachable directly from `SC-017e`.
+Table 8 documents all **10 edge-case and system state screens** designed on page `03 Admin Dashboard (1440px)` and reachable directly from `SC-017e`.
 
-**Table 5: Admin Dashboard System and Edge-Case Screen Inventory (10 Screens)**
+**Table 8: Admin Dashboard System and Edge-Case Screen Inventory (10 Screens)**
 
 | Code | Screen | Figma Link | Trigger Condition | Expected UI Behaviour | Recovery Path | Linked Requirements |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -376,10 +378,41 @@ Table 5 documents all **10 edge-case and system state screens** designed on page
 
 ### 2.7 Interactive Prototype Flows
 
-The clickable Figma prototype connects all `25` frames using `DISSOLVE` (`0.15s`, `EASE_OUT`) transitions with `329` wired interactions:
+The clickable Figma prototype connects all `25` frames using `DISSOLVE` (`0.15s`, `EASE_OUT`) transitions (`329` wired interactions on screen frames, plus `182` inside the reusable `AdminSidebar` component set for `511` total links on page `03`):
 
 - **Sign-in flow:** `SC-013` -> **`Sign in to Admin Dashboard`** -> `SC-014a`.
 - **Left-rail navigation:** All `13` navigation items (`Overview`, `Geography`, `Products & Brands`, `Stores`, `Timing`, `Spending & Prices`, `Behaviour & Baskets`, `Platform Quality`, `Custom Explorer`, `Catalogues`, `Account Status`, `Audit Log`, `Privacy Limits`) switch seamlessly between all authenticated views and shell states.
 - **Privacy wall shortcut:** Clicking the bottom-left `Privacy wall: ON` badge on any authenticated screen opens `SC-017d` (`Privacy Limits`).
 - **Account and Settings shortcut:** Clicking the top-right `SM Admin` profile cluster on all `20` authenticated and shell state screens opens `SC-017e` (`Admin Profile & Settings`), where **`Sign Out Now`** returns to `SC-013`.
 - **QA State Switcher:** Clicking any of the `10` tiles (`STATE-01` to `STATE-10`) inside `SC-017e` jumps straight to that system or edge-case screen, and each state screen includes working recovery buttons back to normal flows.
+### 2.8 Exported Admin Dashboard Screen Sheets
+
+Figures 16 to 22 show exported snapshots of all `25` Admin Dashboard frames from page `03 Admin Dashboard (1440px)` of the shared Figma file.
+
+![SC-013 Admin Sign In](images/admin-dashboard/sc-013.png)
+
+**Figure 16: `SC-013` Admin Sign In (Two-Step Authentication)**
+
+![SC-014a to SC-014d Core Analytics](images/admin-dashboard/sc-014.png)
+
+**Figure 17: `SC-014a` to `SC-014d` Overview, Geography, Products and Brands, and Stores**
+
+![SC-015a to SC-015d Insights and Platform Health](images/admin-dashboard/sc-015.png)
+
+**Figure 18: `SC-015a` to `SC-015d` Timing, Spending and Prices, Behaviour and Baskets, and Platform Quality**
+
+![SC-016 Custom Explorer and Export](images/admin-dashboard/sc-016.png)
+
+**Figure 19: `SC-016` Custom Explorer and CSV/PDF Export**
+
+![SC-017a to SC-017e Governance, Privacy Limits and Settings](images/admin-dashboard/sc-017.png)
+
+**Figure 20: `SC-017a` to `SC-017e` Catalogues, Account Status, Audit Log, Privacy Limits and Settings**
+
+![STATE-01 to STATE-05 Guardrails, Outages, Timeouts and 404](images/admin-dashboard/states-01-05.png)
+
+**Figure 21: `STATE-01` to `STATE-05` Guardrail Blocked, Privacy Offline, 403 Timeout, Empty States and 404**
+
+![STATE-06 to STATE-10 Auth Lockout, Rate Limit, Loading, Confirmations and Viewport Guard](images/admin-dashboard/states-06-10.png)
+
+**Figure 22: `STATE-06` to `STATE-10` Auth Lockout, Rate Limit, Loading Skeletons, Confirmations and Narrow Viewport Guard**
