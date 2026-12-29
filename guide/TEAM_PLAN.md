@@ -2,8 +2,8 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Version** | 2.1 |
-| **Date** | 27 December 2026 |
+| **Version** | 2.2 |
+| **Date** | 29 December 2026 |
 | **Status** | Draft |
 | **Authors** | Khadijah Zahoor, Aleeza Qaiser, Saad Mughal, Zainab Ali Baig |
 | **Supervisor** | Nouman Ali |
@@ -126,7 +126,7 @@ See [`../CONTRIBUTING.md`](../CONTRIBUTING.md) for the full Git cheat sheet, VS 
 - [x] Repository owner pushes `develop` to GitHub (`git push -u origin develop`) and enables branch protection on `main` (require pull request and at least 1 approval; block direct pushes, force pushes and deletion).
 - [ ] Team reviews the 14 choices in Section 21 of `guide/APP_OVERVIEW.md`. If any rule changes, update `guide/APP_OVERVIEW.md` first before anyone starts drafting.
 - [ ] Team confirms the pre-locked `UC-001` to `UC-023` and `SC-001` to `SC-017` tables in Section 6 (and approves logging `SC-001` to `SC-017` in `docs/DECISIONS_LOG.md`, since `guide/DOCUMENTATION_STANDARD.md` does not define screen codes).
-- [ ] Zainab and Saad create one shared Figma file with two separate pages: **User App (Android 360px)** and **Admin Dashboard (Desktop)**.
+- [x] Zainab and Saad create one shared Figma file with two separate pages: **User App (Android 360px)** and **Admin Dashboard (Desktop)**. *([DailyKhata](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5), logged as `DEC-009` **Proposed**.)*
 
 ### Schedule Overview (Parallel Execution)
 
@@ -302,13 +302,13 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Checklist for Admin Dashboard Wireframes (`SC-013` to `SC-017`):**
 
-- [ ] Design desktop wireframes and clickable flow in Figma for `SC-013` to `SC-017`, linked to `UC-017` to `UC-023` (write `US: [mapped at merge]`). *(Markdown wireframes and `US-017` to `US-024` links done in `docs/UI_UX_DESIGN.md`; clickable Figma frames pending.)*
+- [x] Design desktop wireframes and clickable flow in Figma for `SC-013` to `SC-017`, linked to `UC-017` to `UC-023` (write `US: [mapped at merge]`). *(25 clickable frames are in the shared Figma file and linked in `docs/UI_UX_DESIGN.md`.)*
 - [x] On every chart and table, show all 4 required elements from Section 13.4: (1) short plain summary of the main point, (2) active filters and time period, (3) data coverage note (for example, "64% of receipts had an area"), and (4) clear privacy note when hidden for privacy (never shown as `0`).
 - [x] Show the **Synthetic Demo Mode** label on demo data screens.
 - [x] Confirm no Admin screen exposes an individual User's expenses, receipts, photos, notes, budgets, bills or chats.
 - [ ] Export screen images and write short explanations for Section 2 of `docs/UI_UX_DESIGN.md`. *(Screen explanations done in `docs/UI_UX_DESIGN.md`; Figma PNG exports pending.)*
 
-**Status:** `docs/DATA_AND_DATASETS.md` and `docs/UI_UX_DESIGN.md` Section 2 written and integrated on `develop`; clickable Figma frames and exported PNG screenshots pending shared Figma file.
+**Status:** `docs/DATA_AND_DATASETS.md` and `docs/UI_UX_DESIGN.md` Section 2 written and integrated on `develop`; clickable frames are in the shared Figma file. Exported PNG screenshots are still pending.
 
 ---
 
@@ -322,10 +322,10 @@ Each package below is self-contained. Follow your own section without waiting on
 
 **Checklist:**
 
-- [ ] Design Android wireframes (`360px` wide) and clickable end-to-end flows in Figma for all 12 screens (`SC-001` to `SC-012`) listed in Section 6.2.
-- [ ] Link each screen to its pre-locked `UC-###` code(s) from Section 6.2 and write `US: [mapped at merge]` (no need to wait for Aleeza).
-- [ ] Design the mandatory sign-up consent flow on `SC-001`: privacy policy link, separate plain-language group statistics notice (always on, no opt-out toggle), and explicit **I agree** button.
-- [ ] Show all required UI states across the prototype:
+- [x] Design Android wireframes (`360px` wide) and clickable end-to-end flows in Figma for all 12 screens (`SC-001` to `SC-012`) listed in Section 6.2.
+- [x] Link each screen to its pre-locked `UC-###` code(s) from Section 6.2 and write `US: [mapped at merge]` (no need to wait for Aleeza).
+- [x] Design the mandatory sign-up consent flow on `SC-001`: privacy policy link, separate plain-language group statistics notice (always on, no opt-out toggle), and explicit **I agree** button.
+- [x] Show all required UI states across the prototype:
   - Empty history state
   - Field validation errors (zero/negative amount, future date)
   - Receipt scanning loading state and scan-failed retry / manual fallback (at 60 seconds)
@@ -334,10 +334,10 @@ Each package below is self-contained. Follow your own section without waiting on
   - Budget 80% warning and 100% alert (without blocking saving)
   - `Over by Rs. X` state for Available to spend
   - Bad internet / failed service error state
-- [ ] Check readability at **150% text size** with **no horizontal scrolling** (Section 16 of `guide/APP_OVERVIEW.md`).
-- [ ] Keep hidden bookkeeping hidden: never display account codes, debits, credits, journals, or cash/bank balances.
-- [ ] Do not include Optional Section 17 features (Urdu toggle, User export button, saved receipt photo archive, etc.).
-- [ ] Export screen images and write short navigation and screen explanations for Section 1 of `docs/UI_UX_DESIGN.md`.
+- [ ] Check readability at **150% text size** with **no horizontal scrolling** (Section 16 of `guide/APP_OVERVIEW.md`). *(4 busy screens checked: consent, Home, form errors and receipt Draft. The other screens are still to be checked.)*
+- [x] Keep hidden bookkeeping hidden: never display account codes, debits, credits, journals, or cash/bank balances.
+- [x] Do not include Optional Section 17 features (Urdu toggle, User export button, saved receipt photo archive, etc.).
+- [x] Export screen images and write short navigation and screen explanations for Section 1 of `docs/UI_UX_DESIGN.md`.
 
 **Done when:** All 12 User app screens (`SC-001` to `SC-012`) are clickable end-to-end in Figma, required states are visible, screen notes are written, and branch `docs/d4-user-prototype` is pushed.
 
@@ -353,7 +353,7 @@ Each package below is self-contained. Follow your own section without waiting on
    - `docs/DATA_AND_DATASETS.md` (from Saad)
    - `docs/UI_UX_DESIGN.md` (Zainab's Section 1 + Saad's Section 2)
 - [x] Replace every `[mapped at merge]` placeholder with the real cross-linked IDs (`FR-AREA-###`, `UC-###`, `US-###`, `SC-###`).
-- [x] Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens *(6 BRs, 72 FRs, 17 NFRs, 23 UCs, 24 USs, 17 SCs mapped; `SC-001` to `SC-012` prototype pending Zainab)*:
+- [x] Create `docs/TRACEABILITY_MATRIX.md` linking every row across all work packages and confirm zero orphan requirements, use cases, user stories or screens *(6 BRs, 72 FRs, 17 NFRs, 23 UCs, 24 USs, 17 SCs mapped; both prototypes are in the shared Figma file)*:
 
    | Requirement | Use Case | User Story | Data Group | Screen |
    | :--- | :--- | :--- | :--- | :--- |

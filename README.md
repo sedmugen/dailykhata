@@ -8,7 +8,9 @@ DailyKhata is currently in the planning and documentation stage. No application 
 
 The team and supervisor have agreed to the product scope, including the Admin role, in [`guide/APP_OVERVIEW.md`](guide/APP_OVERVIEW.md) (Version 1.0 Final, 23 December 2026). Section 21 of that file lists detailed choices for the team to review and confirm.
 
-The next step is to write the planned specification and design documents in `docs/` in the order given in [`guide/DOCUMENTATION_INDEX.md`](guide/DOCUMENTATION_INDEX.md), record final technology choices in `docs/DECISIONS_LOG.md`, and then implement the system following the six-step build order in the overview.
+Draft requirements, use cases, data, traceability and UI design documents are in `docs/`. The clickable prototype for the Android app and the Admin Dashboard is in one [Figma file](https://www.figma.com/design/DKfTedf0DulPLM6Np05bb5).
+
+The next step is to write the remaining planned documents in `docs/` in the order given in [`guide/DOCUMENTATION_INDEX.md`](guide/DOCUMENTATION_INDEX.md), record final technology choices in `docs/DECISIONS_LOG.md`, and then implement the system following the six-step build order in the overview.
 
 All capabilities listed below describe planned Version 1 or optional scope, not built or tested features. Speed, load, usability and accuracy figures in the overview are targets, not measured results.
 
@@ -32,7 +34,7 @@ Start with the three base documents in `guide/`:
 | [`guide/DOCUMENTATION_STANDARD.md`](guide/DOCUMENTATION_STANDARD.md) | Writing rules, British English, fixed terms, evidence rules, requirement codes, diagram conventions, submission formatting, change control and completion checklist |
 | [`guide/TEAM_PLAN.md`](guide/TEAM_PLAN.md) | Deliverable 4 team work plan covering ownership, phases, use cases, prototype screens and hand-off rules |
 
-The `docs/` directory is currently empty and is reserved for the 18 remaining planned documents listed in the index (starting with `docs/AI_CONTEXT.md` if used, `docs/DECISIONS_LOG.md`, `docs/SRS.md` and `docs/TRACEABILITY_MATRIX.md`). If any future document disagrees with [`guide/APP_OVERVIEW.md`](guide/APP_OVERVIEW.md), update that document or follow the change process in [`guide/DOCUMENTATION_STANDARD.md`](guide/DOCUMENTATION_STANDARD.md).
+The `docs/` directory holds the documents written so far, all in Draft: [`SRS.md`](docs/SRS.md), [`USE_CASES_AND_USER_STORIES.md`](docs/USE_CASES_AND_USER_STORIES.md), [`DATA_AND_DATASETS.md`](docs/DATA_AND_DATASETS.md), [`UI_UX_DESIGN.md`](docs/UI_UX_DESIGN.md), [`TRACEABILITY_MATRIX.md`](docs/TRACEABILITY_MATRIX.md) and [`DECISIONS_LOG.md`](docs/DECISIONS_LOG.md). The other planned documents are listed in the index. If any future document disagrees with [`guide/APP_OVERVIEW.md`](guide/APP_OVERVIEW.md), update that document or follow the change process in [`guide/DOCUMENTATION_STANDARD.md`](guide/DOCUMENTATION_STANDARD.md).
 
 ## Users, roles and planned scope
 
